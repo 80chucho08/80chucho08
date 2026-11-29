@@ -7,7 +7,7 @@
 <a href="mailto:jesuscarbajalsistemas@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-mail-dark.svg"><img src="assets/badge-mail-light.svg" height="44" alt="Email"></picture></a>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="473 contributions in the last year, 2-day streak, longest 15 days, 678 total, 36 public repos, 7 stars"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="473 contributions in the last year, 0-day streak, longest 15 days, 678 total, 36 public repos, 7 stars"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark.svg"><img src="assets/graph-light.svg" width="100%" alt="473 contributions in the last year"></picture>
 
